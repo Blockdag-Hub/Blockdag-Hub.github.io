@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlockDAG | Official</title>
+  <meta name="description" content="BlockDAG, a blockchain network using Directed Acyclic Graph architecture, Proof-of-Work consensus, BDAG, smart contracts and network tools.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/jpeg" href="blockdag-favicon.jfif">
+  <style>
+    :root {
+      --navy: #071426;
+      --navy2: #0c1e36;
+      --blue: #1677ff;
+      --cyan: #42c8ff;
+      --white: #f7fbff;
+      --muted: #a9bbd2;
+      --line: rgba(117, 176, 255, .2);
+      --panel: #102744;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--navy);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { width: min(1120px, 92%); margin: 0 auto; }
+    header {
+      background: #08182c;
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 13px; font-size: 23px; font-weight: 800; letter-spacing: .2px; }
+    .brand img { width: 45px; height: 45px; object-fit: contain; }
+    .banner { width: 100%; margin: 0; padding: 0; overflow: hidden; background: #0b2342; }
+    .banner img { display: block; width: 100%; height: auto; max-height: none; object-fit: contain; border-radius: 0; }
+    main { padding: 48px 0 70px; }
+    .eyebrow { color: var(--cyan); text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 800; }
+    h1 { font-size: clamp(34px, 5vw, 58px); line-height: 1.12; margin: 10px 0 18px; }
+    h2 { font-size: clamp(25px, 3vw, 34px); margin: 0 0 15px; }
+    h3 { margin: 0 0 10px; font-size: 20px; }
+    p { color: var(--muted); margin: 0 0 16px; }
+    .intro { max-width: 900px; font-size: 17px; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 30px 0 58px; }
+    .card { background: linear-gradient(145deg, #112b4b, #0c2039); border: 1px solid var(--line); border-radius: 17px; padding: 24px; }
+    .card .symbol { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 12px; color: white; background: linear-gradient(135deg, var(--blue), #28b7ff); font-size: 20px; font-weight: 800; margin-bottom: 16px; }
+    section { margin-top: 48px; }
+    .two-col { display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px; align-items: stretch; }
+    .info-list { margin: 0; padding-left: 20px; color: var(--muted); }
+    .info-list li { margin: 8px 0; }
+    .network-box { background: radial-gradient(circle at top right, rgba(22,119,255,.24), transparent 55%), var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .network-box strong { color: var(--cyan); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+    .stat { padding: 15px; background: rgba(4,16,31,.55); border: 1px solid var(--line); border-radius: 12px; }
+    .stat b { display: block; font-size: 20px; color: white; }
+    .stat span { color: var(--muted); font-size: 12px; }
+    .note { border-left: 3px solid var(--cyan); padding: 14px 18px; background: rgba(22,119,255,.09); border-radius: 0 10px 10px 0; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); background: #061225; padding: 25px 0; color: var(--muted); font-size: 13px; }
+    @media (max-width: 760px) {
+      .features, .two-col { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; }
+      main { padding-top: 34px; }
+      .brand { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  
+
+  <div class="banner">
+    <img src="BlockDAG.png" alt="BlockDAG network banner">
+  </div>
+
+  <main class="wrap">
+    <div class="eyebrow">Next-generation blockchain architecture</div>
+    <h1>Discover the BlockDAG Network</h1>
+    <p class="intro"><strong>BlockDAG</strong> is a blockchain network built around a Directed Acyclic Graph (DAG) structure and Proof-of-Work (PoW) consensus. Its architecture is designed to let multiple blocks be created and processed in parallel, rather than relying only on a single linear sequence. BlockDAG brings together network security, transaction processing, smart-contract support and the native BDAG asset in one ecosystem.</p>
+
+    <div class="features">
+      <article class="card">
+        <div class="symbol">◇</div>
+        <h3>DAG Architecture</h3>
+        <p>BlockDAG organizes blocks in a graph structure, allowing concurrent block production and parallel validation within the network.</p>
+      </article>
+      <article class="card">
+        <div class="symbol">⌁</div>
+        <h3>Proof-of-Work</h3>
+        <p>The network combines DAG-based ordering with Proof-of-Work to support consensus and help protect transaction history.</p>
+      </article>
+      <article class="card">
+        <div class="symbol">B</div>
+        <h3>BDAG Ecosystem</h3>
+        <p>BDAG is the network's native asset, used for transfers and for paying network fees when interacting with supported applications.</p>
+      </article>
+    </div>
+
+    <section class="two-col">
+      <div>
+        <h2>How BlockDAG Works</h2>
+        <p>BlockDAG In a traditional linear blockchain, blocks are generally connected in one main sequence. BlockDAG uses a Directed Acyclic Graph, where a block can reference multiple earlier blocks. This structure is intended to accommodate blocks created around the same time and bring them into the network's ordering process.</p>
+        <p>The GHOSTDAG protocol described in the project's technical materials helps establish a consistent order across the graph. Combined with Proof-of-Work, this design aims to balance parallel block production with a shared transaction history.</p>
+      </div>
+      <div class="network-box">
+        <h3>Network at a glance</h3>
+        <p>Key concepts associated with the BlockDAG architecture.</p>
+        <div class="stats">
+          <div class="stat"><b>DAG</b><span>Graph-based structure</span></div>
+          <div class="stat"><b>PoW</b><span>Consensus mechanism</span></div>
+          <div class="stat"><b>BDAG</b><span>Native asset symbol</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Smart Contracts and Applications</h2>
+      <p>BlockDAG documentation describes support for Ethereum Virtual Machine (EVM) compatible smart contracts. This compatibility is intended to make familiar development tools and Solidity-based applications more accessible to developers building on the network. Smart contracts can provide the foundation for decentralized applications, digital assets and other on-chain services.</p>
+      <p>The BlockDAG ecosystem's potential use cases include token transfers, decentralized finance applications, digital communities and other services that use programmable blockchain transactions.</p>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <h2>BDAG: The Native Asset</h2>
+        <p>BDAG is identified in BlockDAG's documentation as the native cryptocurrency of the network. It is used for value transfers and network activity, including fees associated with transactions and smart-contract execution.</p>
+        <p>Digital assets can involve substantial price volatility and technical risks. Information about a token's function should not be treated as a prediction of its market value.</p>
+      </div>
+      <div class="card">
+        <h2>Network Tools</h2>
+        <ul class="info-list">
+          <li>Wallets can be configured to interact with supported network environments.</li>
+          <li>Network explorers help users review transaction and address activity.</li>
+          <li>Developers can use compatible tools to build and test smart contracts.</li>
+          <li>Always verify network parameters from current official documentation before use.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Designed for a Connected Web3 Ecosystem</h2>
+      <p>BlockDAG combines graph-based block organization, Proof-of-Work consensus and smart-contract functionality in an architecture intended to support a range of blockchain applications. Its technical direction focuses on parallel processing, network participation and compatibility with tools used across the EVM ecosystem.</p>
+      <div class="note">This page is for general informational purposes only. It is not an investment recommendation, token offer, wallet connection page or official account portal. Always verify project updates, network status and token information through trusted sources before taking action.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 BlockDAG information page. All rights reserved.</div>
+  </footer>
+</body>
+</html>
